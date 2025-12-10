@@ -1,0 +1,18 @@
+@import "tailwindcss" source("../../../src");
+
+
+/* Preline UI */
+@import "../vendor/preline/variants.css";
+@import "../vendor/preline/src/plugins/datepicker/styles.css";
+
+/* Preline Site */
+@import "./config.css";
+@import "./reset.css";
+@import "./variants.css";
+
+/* Third-party plugins */
+@plugin "@tailwindcss/forms";
+@plugin "@tailwindcss/aspect-ratio";
+
+/* Custom */
+@import "./custom.css";
