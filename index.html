@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirasoft - Distribution and Wholesale Trade Automation</title>
+    <script>
+        // Detect user's preferred language from browser
+        function getPreferredLanguage() {
+            const browserLang = navigator.language || navigator.userLanguage;
+            
+            // Map browser languages to our supported languages
+            if (browserLang.startsWith('en')) {
+                return 'en';
+            } else if (browserLang.startsWith('uz')) {
+                return 'uz';
+            } else {
+                return 'ru'; // Default to English
+            }
+        }
+
+        // Check if user has a saved language preference
+        const savedLang = localStorage.getItem('preferredLanguage');
+        const lang = savedLang || getPreferredLanguage();
+        
+        // Save the language preference
+        localStorage.setItem('preferredLanguage', lang);
+        
+        // Redirect to the appropriate language version
+        window.location.replace('./' + lang + '/index.html');
+    </script>
+</head>
+<body>
+    <p>Redirecting...</p>
+</body>
+</html>
